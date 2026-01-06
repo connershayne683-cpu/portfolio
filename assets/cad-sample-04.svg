@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#070a12"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+      <path d="M20 0V40M0 20H40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+
+  <!-- Full drawing sheet -->
+  <rect x="70" y="70" width="1060" height="660" rx="18" fill="#070a12" stroke="#ffffff" stroke-opacity="0.14"/>
+
+  <!-- Title block + revision table -->
+  <g>
+    <rect x="70" y="620" width="1060" height="110" fill="#0b1020" stroke="#ffffff" stroke-opacity="0.14"/>
+    <path d="M70 660H1130M70 695H1130" stroke="#ffffff" stroke-opacity="0.12"/>
+    <path d="M720 620V730M910 620V730M1010 620V730" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="90" y="652" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#ffffff" fill-opacity="0.65">TITLE BLOCK</text>
+    <text x="740" y="652" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#ffffff" fill-opacity="0.65">PROJECT</text>
+    <text x="930" y="652" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#ffffff" fill-opacity="0.65">DWG NO</text>
+    <text x="1028" y="652" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#ffffff" fill-opacity="0.65">REV</text>
+    <text x="740" y="688" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#ffffff" fill-opacity="0.55">Moonstone Sample</text>
+    <text x="930" y="688" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#ffffff" fill-opacity="0.55">SS-004</text>
+    <text x="1036" y="688" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#ffffff" fill-opacity="0.55">A</text>
+    <text x="90" y="716" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#ffffff" fill-opacity="0.55">Units: mm " Scale: 1:1 " General tol: ±0.1</text>
+  </g>
+
+  <!-- Viewports -->
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2">
+    <rect x="100" y="110" width="520" height="470" rx="14"/>
+    <rect x="650" y="110" width="450" height="220" rx="14"/>
+    <rect x="650" y="360" width="450" height="220" rx="14"/>
+  </g>
+
+  <!-- Part views -->
+  <g fill="none" stroke-width="4">
+    <path d="M250 410C250 350 284 316 344 316H376C436 316 470 350 470 410V424C470 484 436 518 376 518H344C284 518 250 484 250 424Z" stroke="url(#accent)"/>
+    <circle cx="360" cy="418" r="38" stroke="#ffffff" stroke-opacity="0.28"/>
+    <path d="M740 220H1010M740 260H1010" stroke="#ffffff" stroke-opacity="0.20"/>
+    <path d="M760 420H990" stroke="#ffffff" stroke-opacity="0.20"/>
+  </g>
+
+  <!-- Notes -->
+  <g font-family="Inter, system-ui, sans-serif" fill="#ffffff" fill-opacity="0.65">
+    <text x="80" y="96" font-size="14" fill-opacity="0.7">AutoCAD Mechanical sample  sheet layout + title block (replace with your real drawing sheet)</text>
+  </g>
+</svg>

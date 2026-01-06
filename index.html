@@ -32,7 +32,18 @@
           <span class="brand-text">Sean Smallwood</span>
         </a>
 
-        <nav class="nav" aria-label="Primary">
+        <button
+          class="icon-btn nav-toggle"
+          type="button"
+          id="navToggle"
+          aria-label="Open menu"
+          aria-controls="primaryNav"
+          aria-expanded="false"
+        >
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+
+        <nav class="nav" id="primaryNav" aria-label="Primary">
           <a href="#work">Work</a>
           <a href="#cad">CAD</a>
           <a href="#automation">Automation</a>
@@ -42,9 +53,8 @@
         </nav>
 
         <div class="header-actions">
-          <button class="btn btn-ghost" type="button" id="themeToggle" aria-label="Toggle theme">
+          <button class="icon-btn" type="button" id="themeToggle" aria-label="Toggle theme">
             <span class="theme-icon" aria-hidden="true"></span>
-            <span class="sr-only">Toggle theme</span>
           </button>
           <a class="btn btn-primary" href="#contact">Hire / Collaborate</a>
         </div>
@@ -116,6 +126,36 @@
             </p>
           </div>
 
+          <div class="toolbar" aria-label="Project filters">
+            <div class="segmented" role="tablist" aria-label="Filter projects by focus">
+              <button class="seg" type="button" data-filter="all" role="tab" aria-selected="true">
+                All
+              </button>
+              <button class="seg" type="button" data-filter="autocad" role="tab" aria-selected="false">
+                AutoCAD
+              </button>
+              <button class="seg" type="button" data-filter="inventor" role="tab" aria-selected="false">
+                Inventor
+              </button>
+              <button class="seg" type="button" data-filter="freecad" role="tab" aria-selected="false">
+                FreeCAD
+              </button>
+              <button class="seg" type="button" data-filter="automation" role="tab" aria-selected="false">
+                Automation
+              </button>
+            </div>
+            <div class="search">
+              <label class="sr-only" for="projectSearch">Search projects</label>
+              <input
+                id="projectSearch"
+                type="search"
+                inputmode="search"
+                placeholder="Search: drawings, BOM, tolerances, export…"
+                autocomplete="off"
+              />
+            </div>
+          </div>
+
           <div class="grid cards" id="projectCards" aria-live="polite"></div>
         </div>
       </section>
@@ -138,6 +178,7 @@
                 width="960"
                 height="640"
                 loading="lazy"
+                data-lightbox="CAD sample — dimensioned drawing (AutoCAD Mechanical)"
               />
               <figcaption>
                 <strong>AutoCAD Mechanical</strong> — dimensioned part drawing (replace with your screenshot)
@@ -150,6 +191,7 @@
                 width="960"
                 height="640"
                 loading="lazy"
+                data-lightbox="CAD sample — assembly view with callouts (Inventor)"
               />
               <figcaption>
                 <strong>Inventor</strong> — assembly view + callouts (replace with your screenshot)
@@ -162,6 +204,7 @@
                 width="960"
                 height="640"
                 loading="lazy"
+                data-lightbox="CAD sample — parametric constraints (FreeCAD)"
               />
               <figcaption>
                 <strong>FreeCAD</strong> — parametric constraints + spreadsheet-driven dimensions
@@ -174,6 +217,7 @@
                 width="960"
                 height="640"
                 loading="lazy"
+                data-lightbox="CAD sample — drawing sheet & title block (AutoCAD Mechanical)"
               />
               <figcaption>
                 <strong>AutoCAD Mechanical</strong> — drawing sheet, title block, revisions
@@ -380,6 +424,7 @@ Sean
                 <button class="btn btn-secondary" type="button" id="copyTemplate">Copy template</button>
                 <a class="btn btn-primary" href="mailto:seansmallwood56@gmail.com?subject=Project%20Moonstone%20-%20Portfolio%20and%20Availability">Email Sean</a>
               </div>
+              <p class="muted small" id="copyStatus" role="status" aria-live="polite"></p>
             </div>
           </div>
 
@@ -391,6 +436,21 @@ Sean
         </div>
       </section>
     </main>
+
+    <button class="to-top" type="button" id="toTop" aria-label="Back to top">
+      ↑
+    </button>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <div class="lightbox-backdrop" data-close="true"></div>
+      <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="Image preview">
+        <button class="icon-btn lightbox-close" type="button" aria-label="Close" data-close="true">
+          ×
+        </button>
+        <img id="lightboxImg" alt="" />
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+      </div>
+    </div>
 
     <script src="./script.js"></script>
   </body>
