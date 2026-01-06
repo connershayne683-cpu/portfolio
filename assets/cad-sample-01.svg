@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#070a12"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+      <path d="M20 0V40M0 20H40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+
+  <!-- Sheet border -->
+  <rect x="60" y="60" width="1080" height="680" rx="18" fill="#070a12" stroke="#ffffff" stroke-opacity="0.14"/>
+
+  <!-- Title block -->
+  <g>
+    <rect x="720" y="660" width="420" height="80" fill="#0b1020" stroke="#ffffff" stroke-opacity="0.14"/>
+    <path d="M720 700H1140M860 660V740M990 660V740" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="735" y="688" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#ffffff" fill-opacity="0.65">TITLE: BRACKET PLATE</text>
+    <text x="875" y="688" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#ffffff" fill-opacity="0.65">DWG NO: SS-001</text>
+    <text x="1005" y="688" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#ffffff" fill-opacity="0.65">REV: A</text>
+    <text x="735" y="722" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#ffffff" fill-opacity="0.55">UNITS: mm " SCALE: 1:2 " MATERIAL: 6061-T6</text>
+  </g>
+
+  <!-- Part outline -->
+  <g fill="none">
+    <path d="M270 520
+             C270 462 304 428 362 428
+             H606
+             C664 428 698 462 698 520
+             V540
+             C698 598 664 632 606 632
+             H362
+             C304 632 270 598 270 540
+             Z"
+          stroke="url(#accent)" stroke-width="5"/>
+    <path d="M350 530
+             C350 500 368 482 398 482
+             H570
+             C600 482 618 500 618 530
+             V530
+             C618 560 600 578 570 578
+             H398
+             C368 578 350 560 350 530
+             Z"
+          stroke="#ffffff" stroke-opacity="0.32" stroke-width="3"/>
+    <circle cx="362" cy="530" r="20" stroke="#ffffff" stroke-opacity="0.30" stroke-width="3"/>
+    <circle cx="606" cy="530" r="20" stroke="#ffffff" stroke-opacity="0.30" stroke-width="3"/>
+  </g>
+
+  <!-- Dimension lines -->
+  <g stroke="#ffffff" stroke-opacity="0.26" stroke-width="2" fill="none">
+    <path d="M270 680H698"/>
+    <path d="M270 662V698M698 662V698"/>
+    <path d="M240 428V632"/>
+    <path d="M222 428H258M222 632H258"/>
+    <path d="M362 632V680M606 632V680" stroke-opacity="0.18"/>
+  </g>
+
+  <!-- Notes -->
+  <g font-family="Inter, system-ui, sans-serif" fill="#ffffff" fill-opacity="0.6">
+    <text x="446" y="710" font-size="14">L = 428</text>
+    <text x="190" y="540" font-size="14" transform="rotate(-90 190 540)">H = 204</text>
+    <text x="80" y="96" font-size="14" fill-opacity="0.7">AutoCAD Mechanical sample  replace with your real drawing</text>
+    <text x="80" y="124" font-size="12" fill-opacity="0.55">Include: tolerances, fits, thread callouts, GD&amp;T (if applicable), revision notes</text>
+  </g>
+</svg>
